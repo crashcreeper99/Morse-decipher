@@ -13,6 +13,16 @@ The project was designed to practice file processing, dictionaries, validation, 
 - `morsecode.txt` — Morse-code mapping data
 - `morse1.txt`, `morse2.txt`, `morse3.txt` — sample/test inputs
 
+## Run locally
+
+Use Python 3 from this repository folder:
+
+```sh
+python main.py
+```
+
+Choose `morse1.txt`, `morse2.txt`, or `morse3.txt` when prompted. The program reads `morsecode.txt` and writes `morse.txt`; save any previous output before rerunning. The original coursework implementation is preserved, and behavior has not been re-tested as part of this documentation cleanup.
+
 ## Skills practiced
 
 - Python dictionaries
@@ -28,3 +38,8 @@ The project was designed to practice file processing, dictionaries, validation, 
 One of the most important parts of this project was learning how dictionaries can be used to map encoded values to readable characters. Working through the program also strengthened my understanding of breaking a larger problem into smaller steps, testing each part, and handling unexpected input.
 
 A future improvement would be to support translation in both directions so the program can convert English into Morse code as well as decode Morse into English. The same basic design could also be extended to other simple encoding systems.
+
+
+## Portfolio navigation
+
+[Joyratech Innovation Lab](https://github.com/crashcreeper99/joyratech-innovation-lab-) · [Embedded Learning](https://github.com/crashcreeper99/Embedded-learning)
